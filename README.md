@@ -2,7 +2,7 @@
 
 Chat with everyone on your local network, without a server, an account or the internet. Computers talk to each other directly.
 
-**[Download Landline 1.0.0](https://github.com/ema420-prog/landline-releases/raw/main/Landline-1.0.0.exe)** for 64-bit Windows 10 and 11. It is one file, and nothing gets installed.
+**[Download Landline 1.0.0](https://github.com/v0xl7/landline-releases/raw/main/Landline-1.0.0.exe)** for 64-bit Windows 10 and 11. It is one file, and nothing gets installed.
 
 ![A private chat in Landline](docs/light.png)
 
